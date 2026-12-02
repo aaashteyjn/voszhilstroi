@@ -283,3 +283,143 @@ requestForm?.addEventListener('submit', event => {
         'Отправка заявок пока недоступна. Свяжитесь с нами по телефону или в мессенджере.';
 
 });
+
+
+/* PROJECT IMAGE CAROUSEL */
+(() => {
+ const dialog = document.getElementById('lightbox');
+ const modalImage = dialog.querySelector('.lightbox__image');
+ const prev = dialog.querySelector('.lightbox-nav--prev');
+ const next = dialog.querySelector('.lightbox-nav--next');
+ let active = null;
+ document.querySelectorAll('.project-carousel').forEach(gallery => {
+  const trigger = gallery.querySelector('.project-card__image');
+  const img = trigger.querySelector('img');
+  const counter = gallery.querySelector('.project-carousel__count');
+  const slides = [{src:trigger.dataset.house,alt:trigger.dataset.houseAlt}, {src:trigger.dataset.plan,alt:trigger.dataset.planAlt}, ...JSON.parse(trigger.dataset.extra || '[]').map((src,i)=>({src,alt:trigger.dataset.houseAlt+' — ракурс '+(i+2)}))];
+  let current=0;
+  function show(index){
+   current=(index+slides.length)%slides.length;
+   img.src=slides[current].src; img.alt=slides[current].alt;
+   trigger.classList.toggle('is-plan',current===1);
+   counter.textContent=`${current+1} / ${slides.length}`;
+   if(dialog.open && active===gallery){modalImage.src=img.src;modalImage.alt=img.alt;}
+  }
+  gallery.changeSlide=direction=>show(current+direction);
+  gallery.querySelector('.project-carousel__prev').addEventListener('click',()=>show(current-1));
+  gallery.querySelector('.project-carousel__next').addEventListener('click',()=>show(current+1));
+  trigger.addEventListener('click',()=>{
+   active=gallery; modalImage.src=slides[current].src; modalImage.alt=slides[current].alt;
+   prev.hidden=next.hidden=false;
+   if(!dialog.open) dialog.showModal();
+  });
+ });
+ prev.addEventListener('click',()=>active?.changeSlide(-1));
+ next.addEventListener('click',()=>active?.changeSlide(1));
+ document.addEventListener('keydown',e=>{if(!dialog.open||!active)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();active.changeSlide(e.key==='ArrowLeft'?-1:1);}});
+ dialog.addEventListener('close',()=>{active=null;prev.hidden=next.hidden=true;});
+})();
+
+
+/* PROJECT REQUEST FORM */
+
+(() => {
+    const dialog = document.getElementById('project-request');
+    const form = document.getElementById('project-request-form');
+    const title = document.getElementById('request-title');
+    const project = document.getElementById('request-project');
+    const status = form.querySelector('.request-status');
+
+    const headings = {
+        price: 'Рассчитать стоимость дома',
+        mortgage: 'Рассчитать ипотеку',
+        custom: 'Расчёт по вашему проекту'
+    };
+
+    let opener;
+
+    document.querySelectorAll('[data-request]').forEach(button => {
+        button.addEventListener('click', event => {
+            event.preventDefault();
+
+            opener = button;
+
+            const type = button.dataset.request;
+
+            const name = button
+                .closest('.project-card')
+                .querySelector('h3')
+                .textContent.trim();
+
+            form.reset();
+            status.textContent = '';
+
+            title.textContent = headings[type];
+
+            project.textContent = (
+                type === 'custom'
+                    ? 'Проект для ориентира: '
+                    : 'Выбранный проект: '
+            ) + name;
+
+            form.elements.request_type.value = type;
+            form.elements.project.value = name;
+
+            dialog.showModal();
+
+            document.body.classList.add('request-open');
+        });
+    });
+
+    dialog.querySelector('.request-close')
+        .addEventListener('click', () => dialog.close());
+
+    dialog.addEventListener('click', event => {
+        if (event.target !== dialog) return;
+
+        const r = dialog.getBoundingClientRect();
+
+        if (
+            event.clientX < r.left ||
+            event.clientX > r.right ||
+            event.clientY < r.top ||
+            event.clientY > r.bottom
+        ) {
+            dialog.close();
+        }
+    });
+
+    dialog.addEventListener('close', () => {
+        document.body.classList.remove('request-open');
+
+        opener?.focus({
+            preventScroll: true
+        });
+
+        form.reset();
+        status.textContent = '';
+    });
+
+    form.elements.phone.addEventListener('input', () => {
+        form.elements.phone.setCustomValidity('');
+    });
+
+    form.addEventListener('submit', event => {
+        event.preventDefault();
+
+        const phone = form.elements.phone;
+        const digits = phone.value.replace(/\D/g, '');
+
+        if (digits.length < 10 || digits.length > 15) {
+            phone.setCustomValidity(
+                'Введите корректный номер телефона.'
+            );
+
+            phone.reportValidity();
+            return;
+        }
+
+        status.textContent =
+            'Демонстрационный режим: данные не отправлены. Отправка будет доступна после подключения CRM.';
+    });
+})();
