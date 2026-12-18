@@ -15,6 +15,7 @@
          НАШ CSS
     ========================================= -->
 <link href="css/style.css" rel="stylesheet"/>
+<link href="css/responsive.css" rel="stylesheet"/>
 </head>
 <body>
 <!-- ========================================
@@ -27,11 +28,11 @@
 <img alt="ВосЖилСтрой — строительная компания" class="logo__image" src="images/logo.PNG"/>
 </a>
 <!-- Навигация -->
-<nav aria-label="Основная навигация" class="nav">
+<nav aria-label="Основная навигация" class="nav" id="main-navigation">
 <a href="#projects">
                     Проекты
                 </a>
-<a href="#services">
+<a href="#package">
                     Услуги
                 </a>
 <a href="#works">
@@ -44,6 +45,11 @@
                     Отзывы
                 </a>
 <a class="partner-link" href="https://восэлектрострой.рф/" rel="noopener noreferrer" target="_blank">⚡ ВосЭлектроСтрой ↗</a>
+<div class="mobile-nav__contacts">
+<a class="mobile-nav__phone" href="tel:+78003005653">8 (800) 300-56-53</a>
+<div class="social-links"><a aria-label="WhatsApp" href="https://wa.me/79035176543" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" width="22"><path d="M4 20l1-4a9 9 0 1 1 4 4z"></path><path d="M9 7c-3 2 3 9 6 8l2-2-3-2-1 1-3-3 1-1z"></path></svg><span>WhatsApp</span></a><a aria-label="Telegram — написать" href="https://t.me/+79035176543" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewBox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram — чат</span></a><a aria-label="Telegram-канал" class="social-channel" href="https://t.me/voszhilstroy" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewBox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram-канал</span></a><a aria-label="Instagram" class="social-instagram" href="https://www.instagram.com/voszhilstroy?lqvp=MWdrYWQ3b2ptN3R3cw%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" width="22"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg><span>Instagram</span></a></div>
+<a class="mobile-nav__cta" href="#contact">Обсудить проект <span aria-hidden="true">↗</span></a>
+</div>
 </nav>
 <!-- Правая часть шапки -->
 <div class="header__right">
@@ -53,13 +59,16 @@
                         Ежедневно 9:00–18:00
                     </span>
 <a href="tel:+78003005653">8 (800) 300-56-53</a>
-<div class="social-links"><a aria-label="WhatsApp" href="https://wa.me/79035176543" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24" width="22"><path d="M4 20l1-4a9 9 0 1 1 4 4z"></path><path d="M9 7c-3 2 3 9 6 8l2-2-3-2-1 1-3-3 1-1z"></path></svg><span>WhatsApp</span></a><a aria-label="Telegram — написать" href="https://t.me/+79035176543" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram — чат</span></a><a aria-label="Telegram-канал" class="social-channel" href="https://t.me/voszhilstroy" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram-канал</span></a><a aria-label="Instagram" class="social-instagram" href="https://www.instagram.com/voszhilstroy?lqvp=MWdrYWQ3b2ptN3R3cw%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="22"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg><span>Instagram</span></a></div></div>
+<div class="social-links"><a aria-label="WhatsApp" href="https://wa.me/79035176543" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" width="22"><path d="M4 20l1-4a9 9 0 1 1 4 4z"></path><path d="M9 7c-3 2 3 9 6 8l2-2-3-2-1 1-3-3 1-1z"></path></svg><span>WhatsApp</span></a><a aria-label="Telegram — написать" href="https://t.me/+79035176543" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewBox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram — чат</span></a><a aria-label="Telegram-канал" class="social-channel" href="https://t.me/voszhilstroy" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewBox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram-канал</span></a><a aria-label="Instagram" class="social-instagram" href="https://www.instagram.com/voszhilstroy?lqvp=MWdrYWQ3b2ptN3R3cw%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" width="22"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg><span>Instagram</span></a></div></div>
 <!-- CTA -->
 <a class="header__button" href="#contact">
                     Обсудить проект
                 </a>
 </div>
+<a class="mobile-call" href="tel:+78003005653" aria-label="Позвонить в ВосЖилСтрой"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 19a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.3 4.2 2 2 0 0 1 4.3 2h3a2 2 0 0 1 2 1.7l.5 3.1a2 2 0 0 1-.6 2.1l-1.3 1.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.1.5a2 2 0 0 1 1.6 2.1z"/></svg></a>
+<button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button>
 </div>
+<div class="menu-backdrop" hidden aria-hidden="true"></div>
 </header>
 <!-- ========================================
          MAIN
@@ -227,7 +236,7 @@
 <div class="project-card__specs">
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 4h16v16H4z"></path>
 <path d="M8 8h8v8H8z"></path>
 </svg>
@@ -239,7 +248,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 12h16"></path>
 <path d="M7 9l-3 3 3 3"></path>
 <path d="M17 9l3 3-3 3"></path>
@@ -252,7 +261,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 19h16"></path>
 <path d="M6 19V11h12v8"></path>
 <path d="M9 11V6h6v5"></path>
@@ -265,7 +274,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 18v-6h14v6"></path>
 <path d="M5 15h14"></path>
 <path d="M7 12V9h4v3"></path>
@@ -280,7 +289,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 12h14"></path>
 <path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
 <path d="M8 19v2"></path>
@@ -294,7 +303,7 @@
 </div>
 </div>
 </div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
+<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
 </article><article class="project-card" data-area="84.74">
 <div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-2-2.jpg", "images/projects/house-2-3.jpg", "images/projects/house-2-4.jpg"]' data-house="images/projects/house-2.jpg" data-house-alt="Новлянск 8×15 — внешний вид" data-lightbox="" data-plan="images/projects/plan-2.png" data-plan-alt="Новлянск 8×15 — планировка" type="button">
 <img alt="Новлянск 8×15 — внешний вид" loading="lazy" src="images/projects/house-2.jpg"/>
@@ -313,7 +322,7 @@
 <div class="project-card__specs">
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 4h16v16H4z"></path>
 <path d="M8 8h8v8H8z"></path>
 </svg>
@@ -325,7 +334,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 12h16"></path>
 <path d="M7 9l-3 3 3 3"></path>
 <path d="M17 9l3 3-3 3"></path>
@@ -338,7 +347,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 19h16"></path>
 <path d="M6 19V11h12v8"></path>
 <path d="M9 11V6h6v5"></path>
@@ -351,7 +360,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 18v-6h14v6"></path>
 <path d="M5 15h14"></path>
 <path d="M7 12V9h4v3"></path>
@@ -366,7 +375,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 12h14"></path>
 <path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
 <path d="M8 19v2"></path>
@@ -380,10 +389,10 @@
 </div>
 </div>
 </div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
+<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
 </article><article class="project-card" data-area="94.08">
-<div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-3-2.jpg", "images/projects/house-3-3.jpg", "images/projects/house-3-4.jpg"]' data-house="images/projects/house-3.jpg" data-house-alt="Константиново 9/12 — вариант 1 — внешний вид" data-lightbox="" data-plan="images/projects/plan-3.png" data-plan-alt="Константиново 9/12 — вариант 1 — планировка" type="button">
-<img alt="Константиново 9/12 — вариант 1 — внешний вид" loading="lazy" src="images/projects/house-3.jpg"/>
+<div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-3-2.jpg", "images/projects/house-3-3.jpg", "images/projects/house-3-4.jpg"]' data-house="images/projects/house-3.jpg" data-house-alt="Константиново 9/12 — внешний вид" data-lightbox="" data-plan="images/projects/plan-3.png" data-plan-alt="Константиново 9/12 — планировка" type="button">
+<img alt="Константиново 9/12 — внешний вид" loading="lazy" src="images/projects/house-3.jpg"/>
 </button><button aria-label="Предыдущее изображение" class="project-carousel__arrow project-carousel__prev" type="button">‹</button><button aria-label="Следующее изображение" class="project-carousel__arrow project-carousel__next" type="button">›</button><span aria-live="polite" class="project-carousel__count">1 / 5</span></div>
 <div class="project-card__body">
 <div class="project-card__top">
@@ -391,7 +400,7 @@
 <span class="project-card__type">
                                 Каркасный дом
                             </span>
-<h3>Константиново 9/12 — вариант 1</h3>
+<h3>Константиново 9/12</h3>
 </div>
 <div class="project-card__price"><a aria-haspopup="dialog" data-request="price" href="#contact">Рассчитать стоимость</a></div>
 </div>
@@ -399,7 +408,7 @@
 <div class="project-card__specs">
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 4h16v16H4z"></path>
 <path d="M8 8h8v8H8z"></path>
 </svg>
@@ -411,7 +420,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 12h16"></path>
 <path d="M7 9l-3 3 3 3"></path>
 <path d="M17 9l3 3-3 3"></path>
@@ -424,7 +433,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 19h16"></path>
 <path d="M6 19V11h12v8"></path>
 <path d="M9 11V6h6v5"></path>
@@ -437,7 +446,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 18v-6h14v6"></path>
 <path d="M5 15h14"></path>
 <path d="M7 12V9h4v3"></path>
@@ -452,7 +461,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 12h14"></path>
 <path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
 <path d="M8 19v2"></path>
@@ -466,93 +475,7 @@
 </div>
 </div>
 </div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
-</article><article class="project-card" data-area="94.08">
-<div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-4-2.jpg", "images/projects/house-4-3.jpg", "images/projects/house-4-4.jpg"]' data-house="images/projects/house-4.jpg" data-house-alt="Константиново 9/12 — вариант 2 — внешний вид" data-lightbox="" data-plan="images/projects/plan-4.png" data-plan-alt="Константиново 9/12 — вариант 2 — планировка" type="button">
-<img alt="Константиново 9/12 — вариант 2 — внешний вид" loading="lazy" src="images/projects/house-4.jpg"/>
-</button><button aria-label="Предыдущее изображение" class="project-carousel__arrow project-carousel__prev" type="button">‹</button><button aria-label="Следующее изображение" class="project-carousel__arrow project-carousel__next" type="button">›</button><span aria-live="polite" class="project-carousel__count">1 / 5</span></div>
-<div class="project-card__body">
-<div class="project-card__top">
-<div>
-<span class="project-card__type">
-                                Каркасный дом
-                            </span>
-<h3>Константиново 9/12 — вариант 2</h3>
-</div>
-<div class="project-card__price"><a aria-haspopup="dialog" data-request="price" href="#contact">Рассчитать стоимость</a></div>
-</div>
-<!-- Характеристики -->
-<div class="project-card__specs">
-<div class="project-spec">
-<div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
-<path d="M4 4h16v16H4z"></path>
-<path d="M8 8h8v8H8z"></path>
-</svg>
-</div>
-<div>
-<span>Внутр. площадь</span>
-<strong>94,08 м²</strong>
-</div>
-</div>
-<div class="project-spec">
-<div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
-<path d="M4 12h16"></path>
-<path d="M7 9l-3 3 3 3"></path>
-<path d="M17 9l3 3-3 3"></path>
-</svg>
-</div>
-<div>
-<span>Размер</span>
-<strong>12 × 9 м</strong>
-</div>
-</div>
-<div class="project-spec">
-<div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
-<path d="M4 19h16"></path>
-<path d="M6 19V11h12v8"></path>
-<path d="M9 11V6h6v5"></path>
-</svg>
-</div>
-<div>
-<span>Этажей</span>
-<strong>1 этаж</strong>
-</div>
-</div>
-<div class="project-spec">
-<div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
-<path d="M5 18v-6h14v6"></path>
-<path d="M5 15h14"></path>
-<path d="M7 12V9h4v3"></path>
-<path d="M4 18v2"></path>
-<path d="M20 18v2"></path>
-</svg>
-</div>
-<div>
-<span>Спален</span>
-<strong>3</strong>
-</div>
-</div>
-<div class="project-spec">
-<div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
-<path d="M5 12h14"></path>
-<path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
-<path d="M8 19v2"></path>
-<path d="M16 19v2"></path>
-<path d="M17 9V6a2 2 0 0 0-4 0"></path>
-</svg>
-</div>
-<div>
-<span>Санузлов</span>
-<strong>2</strong>
-</div>
-</div>
-</div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
+<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
 </article><article class="project-card" data-area="93.76">
 <div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-5-2.jpg", "images/projects/house-5-3.jpg", "images/projects/house-5-4.jpg"]' data-house="images/projects/house-5.jpg" data-house-alt="Видное 12×9 — внешний вид" data-lightbox="" data-plan="images/projects/plan-5.png" data-plan-alt="Видное 12×9 — планировка" type="button">
 <img alt="Видное 12×9 — внешний вид" loading="lazy" src="images/projects/house-5.jpg"/>
@@ -571,7 +494,7 @@
 <div class="project-card__specs">
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 4h16v16H4z"></path>
 <path d="M8 8h8v8H8z"></path>
 </svg>
@@ -583,7 +506,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 12h16"></path>
 <path d="M7 9l-3 3 3 3"></path>
 <path d="M17 9l3 3-3 3"></path>
@@ -596,7 +519,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 19h16"></path>
 <path d="M6 19V11h12v8"></path>
 <path d="M9 11V6h6v5"></path>
@@ -609,7 +532,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 18v-6h14v6"></path>
 <path d="M5 15h14"></path>
 <path d="M7 12V9h4v3"></path>
@@ -624,7 +547,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 12h14"></path>
 <path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
 <path d="M8 19v2"></path>
@@ -638,7 +561,7 @@
 </div>
 </div>
 </div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
+<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
 </article><article class="project-card" data-area="127.55">
 <div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-6-2.jpg", "images/projects/house-6-3.jpg", "images/projects/house-6-4.jpg"]' data-house="images/projects/house-6.jpg" data-house-alt="Хорошово 2 — внешний вид" data-lightbox="" data-plan="images/projects/plan-6.png" data-plan-alt="Хорошово 2 — планировка" type="button">
 <img alt="Хорошово 2 — внешний вид" loading="lazy" src="images/projects/house-6.jpg"/>
@@ -657,7 +580,7 @@
 <div class="project-card__specs">
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 4h16v16H4z"></path>
 <path d="M8 8h8v8H8z"></path>
 </svg>
@@ -669,7 +592,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 12h16"></path>
 <path d="M7 9l-3 3 3 3"></path>
 <path d="M17 9l3 3-3 3"></path>
@@ -682,7 +605,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 19h16"></path>
 <path d="M6 19V11h12v8"></path>
 <path d="M9 11V6h6v5"></path>
@@ -695,7 +618,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 18v-6h14v6"></path>
 <path d="M5 15h14"></path>
 <path d="M7 12V9h4v3"></path>
@@ -710,7 +633,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 12h14"></path>
 <path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
 <path d="M8 19v2"></path>
@@ -724,7 +647,7 @@
 </div>
 </div>
 </div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
+<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
 </article><article class="project-card" data-area="133.48">
 <div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-7-2.jpg", "images/projects/house-7-3.jpg", "images/projects/house-7-4.jpg"]' data-house="images/projects/house-7.jpg" data-house-alt="Цюрупа 15/10 — внешний вид" data-lightbox="" data-plan="images/projects/plan-7.png" data-plan-alt="Цюрупа 15/10 — планировка" type="button">
 <img alt="Цюрупа 15/10 — внешний вид" loading="lazy" src="images/projects/house-7.jpg"/>
@@ -743,7 +666,7 @@
 <div class="project-card__specs">
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 4h16v16H4z"></path>
 <path d="M8 8h8v8H8z"></path>
 </svg>
@@ -755,7 +678,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 12h16"></path>
 <path d="M7 9l-3 3 3 3"></path>
 <path d="M17 9l3 3-3 3"></path>
@@ -768,7 +691,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 19h16"></path>
 <path d="M6 19V11h12v8"></path>
 <path d="M9 11V6h6v5"></path>
@@ -781,7 +704,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 18v-6h14v6"></path>
 <path d="M5 15h14"></path>
 <path d="M7 12V9h4v3"></path>
@@ -796,7 +719,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 12h14"></path>
 <path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
 <path d="M8 19v2"></path>
@@ -810,7 +733,7 @@
 </div>
 </div>
 </div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
+<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
 </article><article class="project-card" data-area="136.2">
 <div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-8-2.jpg", "images/projects/house-8-3.jpg", "images/projects/house-8-4.jpg"]' data-house="images/projects/house-8.jpg" data-house-alt="Коломна 2 14/10 — внешний вид" data-lightbox="" data-plan="images/projects/plan-8.png" data-plan-alt="Коломна 2 14/10 — планировка" type="button">
 <img alt="Коломна 2 14/10 — внешний вид" loading="lazy" src="images/projects/house-8.jpg"/>
@@ -829,7 +752,7 @@
 <div class="project-card__specs">
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 4h16v16H4z"></path>
 <path d="M8 8h8v8H8z"></path>
 </svg>
@@ -841,7 +764,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 12h16"></path>
 <path d="M7 9l-3 3 3 3"></path>
 <path d="M17 9l3 3-3 3"></path>
@@ -854,7 +777,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 19h16"></path>
 <path d="M6 19V11h12v8"></path>
 <path d="M9 11V6h6v5"></path>
@@ -867,7 +790,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 18v-6h14v6"></path>
 <path d="M5 15h14"></path>
 <path d="M7 12V9h4v3"></path>
@@ -882,7 +805,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 12h14"></path>
 <path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
 <path d="M8 19v2"></path>
@@ -896,7 +819,7 @@
 </div>
 </div>
 </div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
+<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
 </article><article class="project-card" data-area="153.56">
 <div class="project-carousel"><button aria-label="Увеличить фотографию проекта" class="project-card__image" data-extra='["images/projects/house-9-2.jpg", "images/projects/house-9-3.jpg", "images/projects/house-9-4.jpg"]' data-house="images/projects/house-9.jpg" data-house-alt="Визуализация проекта 26-03.10 / 2" data-lightbox="" data-plan="images/projects/plan-9.png" data-plan-alt="Планировка 26-03.10 / 2" type="button">
 <img alt="Визуализация проекта 26-03.10 / 2" loading="lazy" src="images/projects/house-9.jpg"/>
@@ -915,7 +838,7 @@
 <div class="project-card__specs">
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 4h16v16H4z"></path>
 <path d="M8 8h8v8H8z"></path>
 </svg>
@@ -927,7 +850,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 12h16"></path>
 <path d="M7 9l-3 3 3 3"></path>
 <path d="M17 9l3 3-3 3"></path>
@@ -940,7 +863,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M4 19h16"></path>
 <path d="M6 19V11h12v8"></path>
 <path d="M9 11V6h6v5"></path>
@@ -953,7 +876,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 18v-6h14v6"></path>
 <path d="M5 15h14"></path>
 <path d="M7 12V9h4v3"></path>
@@ -968,7 +891,7 @@
 </div>
 <div class="project-spec">
 <div class="project-spec__icon">
-<svg aria-hidden="true" viewbox="0 0 24 24">
+<svg aria-hidden="true" viewBox="0 0 24 24">
 <path d="M5 12h14"></path>
 <path d="M7 12v2a5 5 0 0 0 10 0v-2"></path>
 <path d="M8 19v2"></path>
@@ -982,7 +905,7 @@
 </div>
 </div>
 </div>
-<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
+<div class="project-request-actions"><button aria-haspopup="dialog" data-request="mortgage" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="18" rx="2" width="14" x="5" y="3"></rect><path d="M8 7h8M8 11h2m4 0h2m-8 4h2m4 0h2"></path></svg><span>Рассчитать ипотеку</span><span aria-hidden="true" class="request-arrow">↗</span></button><button aria-haspopup="dialog" data-request="custom" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4h16v6M7 8h7M7 12h4M12 20l2-5 6-6 3 3-6 6-5 2z"></path></svg><span>Расчёт по вашему проекту</span><span aria-hidden="true" class="request-arrow">↗</span></button></div></div>
 </article></div>
 </div>
 </section>
@@ -1128,7 +1051,7 @@
 <span class="process-step__dot"></span>
 <span class="process-step__title">
                     Проект
-                </span>
+                </span><span class="process-step__short" aria-hidden="true">Проект</span>
 </button>
 <button class="process-step" data-step="1" type="button">
 <span class="process-step__number">
@@ -1137,7 +1060,7 @@
 <span class="process-step__dot"></span>
 <span class="process-step__title">
                     Смета и договор
-                </span>
+                </span><span class="process-step__short" aria-hidden="true">Смета</span>
 </button>
 <button class="process-step" data-step="2" type="button">
 <span class="process-step__number">
@@ -1146,7 +1069,7 @@
 <span class="process-step__dot"></span>
 <span class="process-step__title">
                     Строительство
-                </span>
+                </span><span class="process-step__short" aria-hidden="true">Стройка</span>
 </button>
 <button class="process-step" data-step="3" type="button">
 <span class="process-step__number">
@@ -1155,7 +1078,7 @@
 <span class="process-step__dot"></span>
 <span class="process-step__title">
                     Контроль
-                </span>
+                </span><span class="process-step__short" aria-hidden="true">Контроль</span>
 </button>
 <button class="process-step" data-step="4" type="button">
 <span class="process-step__number">
@@ -1164,7 +1087,7 @@
 <span class="process-step__dot"></span>
 <span class="process-step__title">
                     Ваш дом
-                </span>
+                </span><span class="process-step__short" aria-hidden="true">Сдача</span>
 </button>
 </div>
 </div>
@@ -1547,13 +1470,13 @@
 <label for="contact-name">
                         Ваше имя
                     </label>
-<input id="contact-name" name="name" placeholder="Александр" type="text"/>
+<input id="contact-name" name="name" autocomplete="name" required placeholder="Александр" type="text"/>
 </div>
 <div class="contact-form__field">
 <label for="contact-phone">
                         Телефон
                     </label>
-<input id="contact-phone" name="phone" placeholder="+7 (___) ___-__-__" type="tel"/>
+<input id="contact-phone" name="phone" autocomplete="tel" required placeholder="+7 (___) ___-__-__" type="tel"/>
 </div>
 <div class="contact-form__field">
 <label for="contact-comment">
@@ -1592,7 +1515,7 @@
 <div class="geography__bottom">
 <p>Офис ВосЖилСтрой</p>
 <a href="https://yandex.ru/maps/?rtext=~55.317145%2C38.646768" rel="noopener noreferrer" target="_blank">Построить маршрут <span class="geography__arrow">↗</span></a>
-<div class="social-links"><a aria-label="WhatsApp" href="https://wa.me/79035176543" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24" width="22"><path d="M4 20l1-4a9 9 0 1 1 4 4z"></path><path d="M9 7c-3 2 3 9 6 8l2-2-3-2-1 1-3-3 1-1z"></path></svg><span>WhatsApp</span></a><a aria-label="Telegram — написать" href="https://t.me/+79035176543" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram — чат</span></a><a aria-label="Telegram-канал" class="social-channel" href="https://t.me/voszhilstroy" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram-канал</span></a><a aria-label="Instagram" class="social-instagram" href="https://www.instagram.com/voszhilstroy?lqvp=MWdrYWQ3b2ptN3R3cw%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="22"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg><span>Instagram</span></a></div></div>
+<div class="social-links"><a aria-label="WhatsApp" href="https://wa.me/79035176543" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" width="22"><path d="M4 20l1-4a9 9 0 1 1 4 4z"></path><path d="M9 7c-3 2 3 9 6 8l2-2-3-2-1 1-3-3 1-1z"></path></svg><span>WhatsApp</span></a><a aria-label="Telegram — написать" href="https://t.me/+79035176543" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewBox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram — чат</span></a><a aria-label="Telegram-канал" class="social-channel" href="https://t.me/voszhilstroy" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewBox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram-канал</span></a><a aria-label="Instagram" class="social-instagram" href="https://www.instagram.com/voszhilstroy?lqvp=MWdrYWQ3b2ptN3R3cw%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" width="22"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg><span>Instagram</span></a></div></div>
 </div>
 </section>
 <footer class="footer">
@@ -1641,7 +1564,7 @@
                         Ежедневно<br/>
                         09:00 — 20:00
                     </p>
-<div class="social-links"><a aria-label="WhatsApp" href="https://wa.me/79035176543" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24" width="22"><path d="M4 20l1-4a9 9 0 1 1 4 4z"></path><path d="M9 7c-3 2 3 9 6 8l2-2-3-2-1 1-3-3 1-1z"></path></svg><span>WhatsApp</span></a><a aria-label="Telegram — написать" href="https://t.me/+79035176543" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram — чат</span></a><a aria-label="Telegram-канал" class="social-channel" href="https://t.me/voszhilstroy" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram-канал</span></a><a aria-label="Instagram" class="social-instagram" href="https://www.instagram.com/voszhilstroy?lqvp=MWdrYWQ3b2ptN3R3cw%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="22"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg><span>Instagram</span></a></div><a class="company-email" href="mailto:voszhilstroi@yandex.ru">voszhilstroi@yandex.ru</a></div>
+<div class="social-links"><a aria-label="WhatsApp" href="https://wa.me/79035176543" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" width="22"><path d="M4 20l1-4a9 9 0 1 1 4 4z"></path><path d="M9 7c-3 2 3 9 6 8l2-2-3-2-1 1-3-3 1-1z"></path></svg><span>WhatsApp</span></a><a aria-label="Telegram — написать" href="https://t.me/+79035176543" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewBox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram — чат</span></a><a aria-label="Telegram-канал" class="social-channel" href="https://t.me/voszhilstroy" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="22" viewBox="0 0 24 24" width="22"><path d="M2 10l20-8-4 20-6-5-3 3v-6l9-8-11 7z"></path></svg><span>Telegram-канал</span></a><a aria-label="Instagram" class="social-instagram" href="https://www.instagram.com/voszhilstroy?lqvp=MWdrYWQ3b2ptN3R3cw%3D%3D&amp;utm_source=qr" rel="noopener noreferrer" target="_blank"><svg fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" width="22"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg><span>Instagram</span></a></div><a class="company-email" href="mailto:voszhilstroi@yandex.ru">voszhilstroi@yandex.ru</a></div>
 </div>
 <!-- ADDRESS -->
 <div class="footer__column">
